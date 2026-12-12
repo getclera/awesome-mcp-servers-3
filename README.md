@@ -109,6 +109,7 @@ Where that JSON lives, and which extra keys it takes, differs per client -- chec
 |--------|-------------|----------|
 | [Apache Doris MCP](https://github.com/apache/doris-mcp-server) | Official Apache Doris analytics database queries and management | Python |
 | [BigQuery MCP](https://github.com/ergut/mcp-bigquery-server) | Query Google BigQuery datasets and tables | TypeScript |
+| [CivicDataForge](https://github.com/equinoxaifinance-rgb/civicdataforge-mcp) | Source-linked public records for permits, company identities and compliance | JavaScript |
 | [ClickHouse MCP](https://github.com/ClickHouse/mcp-clickhouse) | Official ClickHouse columnar analytics | Python |
 | [Confluent MCP](https://github.com/confluentinc/mcp-confluent) | Official Confluent Cloud Kafka topics, connectors and Flink | TypeScript |
 | [Couchbase MCP](https://github.com/couchbase/mcp-server-couchbase) | Official Couchbase and Capella cluster, scope and query access | Python |
